@@ -1,0 +1,296 @@
+{
+    "file_name": "pitch_desk.pdf",
+    "total_pages": 5,
+    "extraction_report": {
+        "metrics": [
+            {
+                "metric": "revenue",
+                "value": "1200000",
+                "currency": "USD",
+                "period": "FY2025",
+                "status": "actual",
+                "page": 2,
+                "evidence": "FY2025 actual revenue: USD 1.2M"
+            },
+            {
+                "metric": "users",
+                "value": "25000",
+                "currency": null,
+                "period": "Dec 2025",
+                "status": "actual",
+                "page": 2,
+                "evidence": "Dec 2025 actual monthly active users: 25K"
+            },
+            {
+                "metric": "users",
+                "value": "60000",
+                "currency": null,
+                "period": "Dec 2025",
+                "status": "actual",
+                "page": 2,
+                "evidence": "Dec 2025 actual registered users: 60K"
+            },
+            {
+                "metric": "revenue",
+                "value": "1400000",
+                "currency": "USD",
+                "period": "FY2025",
+                "status": "actual",
+                "page": 3,
+                "evidence": "FY2025 actual revenue: USD 1.4M"
+            },
+            {
+                "metric": "revenue",
+                "value": "1400000",
+                "currency": "USD",
+                "period": "FY2025",
+                "status": "actual",
+                "page": 3,
+                "evidence": "FY2025 actual ARR: USD 1.4M"
+            },
+            {
+                "metric": "revenue",
+                "value": "2100000",
+                "currency": "USD",
+                "period": "FY2026",
+                "status": "projected",
+                "page": 3,
+                "evidence": "FY2026 projected revenue: USD 2.1M"
+            },
+            {
+                "metric": "users",
+                "value": "30000",
+                "currency": null,
+                "period": "Dec 2025",
+                "status": "actual",
+                "page": 4,
+                "evidence": "Dec 2025 actual monthly active users: 30,000"
+            },
+            {
+                "metric": "users",
+                "value": "60000",
+                "currency": null,
+                "period": "Dec 2025",
+                "status": "actual",
+                "page": 4,
+                "evidence": "Dec 2025 actual registered users: 60,000"
+            },
+            {
+                "metric": "users",
+                "value": "33000",
+                "currency": null,
+                "period": "Jan 2026",
+                "status": "actual",
+                "page": 4,
+                "evidence": "Jan 2026 actual monthly active users: 33K"
+            },
+            {
+                "metric": "funding_ask",
+                "value": "2000000",
+                "currency": "USD",
+                "period": null,
+                "status": "unknown",
+                "page": 5,
+                "evidence": "Seed funding ask: USD 2M"
+            },
+            {
+                "metric": "funding_ask",
+                "value": "2500000",
+                "currency": "USD",
+                "period": null,
+                "status": "unknown",
+                "page": 5,
+                "evidence": "Seed funding ask: USD 2.5M"
+            }
+        ]
+    },
+    "validation_report": {
+        "total_metrics": 11,
+        "inconsistencies": [
+            {
+                "metric": "revenue",
+                "status": "inconsistent",
+                "first_metric": {
+                    "metric": "revenue",
+                    "value": "1200000",
+                    "currency": "USD",
+                    "period": "FY2025",
+                    "status": "actual",
+                    "page": 2,
+                    "evidence": "FY2025 actual revenue: USD 1.2M"
+                },
+                "second_metric": {
+                    "metric": "revenue",
+                    "value": "1400000",
+                    "currency": "USD",
+                    "period": "FY2025",
+                    "status": "actual",
+                    "page": 3,
+                    "evidence": "FY2025 actual revenue: USD 1.4M"
+                },
+                "reason": "Different values under the same context."
+            },
+            {
+                "metric": "revenue",
+                "status": "inconsistent",
+                "first_metric": {
+                    "metric": "revenue",
+                    "value": "1200000",
+                    "currency": "USD",
+                    "period": "FY2025",
+                    "status": "actual",
+                    "page": 2,
+                    "evidence": "FY2025 actual revenue: USD 1.2M"
+                },
+                "second_metric": {
+                    "metric": "revenue",
+                    "value": "1400000",
+                    "currency": "USD",
+                    "period": "FY2025",
+                    "status": "actual",
+                    "page": 3,
+                    "evidence": "FY2025 actual ARR: USD 1.4M"
+                },
+                "reason": "Different values under the same context."
+            },
+            {
+                "metric": "users",
+                "status": "inconsistent",
+                "first_metric": {
+                    "metric": "users",
+                    "value": "25000",
+                    "currency": null,
+                    "period": "Dec 2025",
+                    "status": "actual",
+                    "page": 2,
+                    "evidence": "Dec 2025 actual monthly active users: 25K"
+                },
+                "second_metric": {
+                    "metric": "users",
+                    "value": "60000",
+                    "currency": null,
+                    "period": "Dec 2025",
+                    "status": "actual",
+                    "page": 2,
+                    "evidence": "Dec 2025 actual registered users: 60K"
+                },
+                "reason": "Different values under the same context."
+            },
+            {
+                "metric": "users",
+                "status": "inconsistent",
+                "first_metric": {
+                    "metric": "users",
+                    "value": "25000",
+                    "currency": null,
+                    "period": "Dec 2025",
+                    "status": "actual",
+                    "page": 2,
+                    "evidence": "Dec 2025 actual monthly active users: 25K"
+                },
+                "second_metric": {
+                    "metric": "users",
+                    "value": "30000",
+                    "currency": null,
+                    "period": "Dec 2025",
+                    "status": "actual",
+                    "page": 4,
+                    "evidence": "Dec 2025 actual monthly active users: 30,000"
+                },
+                "reason": "Different values under the same context."
+            },
+            {
+                "metric": "users",
+                "status": "inconsistent",
+                "first_metric": {
+                    "metric": "users",
+                    "value": "25000",
+                    "currency": null,
+                    "period": "Dec 2025",
+                    "status": "actual",
+                    "page": 2,
+                    "evidence": "Dec 2025 actual monthly active users: 25K"
+                },
+                "second_metric": {
+                    "metric": "users",
+                    "value": "60000",
+                    "currency": null,
+                    "period": "Dec 2025",
+                    "status": "actual",
+                    "page": 4,
+                    "evidence": "Dec 2025 actual registered users: 60,000"
+                },
+                "reason": "Different values under the same context."
+            },
+            {
+                "metric": "users",
+                "status": "inconsistent",
+                "first_metric": {
+                    "metric": "users",
+                    "value": "60000",
+                    "currency": null,
+                    "period": "Dec 2025",
+                    "status": "actual",
+                    "page": 2,
+                    "evidence": "Dec 2025 actual registered users: 60K"
+                },
+                "second_metric": {
+                    "metric": "users",
+                    "value": "30000",
+                    "currency": null,
+                    "period": "Dec 2025",
+                    "status": "actual",
+                    "page": 4,
+                    "evidence": "Dec 2025 actual monthly active users: 30,000"
+                },
+                "reason": "Different values under the same context."
+            },
+            {
+                "metric": "users",
+                "status": "inconsistent",
+                "first_metric": {
+                    "metric": "users",
+                    "value": "30000",
+                    "currency": null,
+                    "period": "Dec 2025",
+                    "status": "actual",
+                    "page": 4,
+                    "evidence": "Dec 2025 actual monthly active users: 30,000"
+                },
+                "second_metric": {
+                    "metric": "users",
+                    "value": "60000",
+                    "currency": null,
+                    "period": "Dec 2025",
+                    "status": "actual",
+                    "page": 4,
+                    "evidence": "Dec 2025 actual registered users: 60,000"
+                },
+                "reason": "Different values under the same context."
+            },
+            {
+                "metric": "funding_ask",
+                "status": "needs_review",
+                "first_metric": {
+                    "metric": "funding_ask",
+                    "value": "2000000",
+                    "currency": "USD",
+                    "period": null,
+                    "status": "unknown",
+                    "page": 5,
+                    "evidence": "Seed funding ask: USD 2M"
+                },
+                "second_metric": {
+                    "metric": "funding_ask",
+                    "value": "2500000",
+                    "currency": "USD",
+                    "period": null,
+                    "status": "unknown",
+                    "page": 5,
+                    "evidence": "Seed funding ask: USD 2.5M"
+                },
+                "reason": "Different values with incomplete context."
+            }
+        ]
+    }
+}
